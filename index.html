@@ -377,13 +377,13 @@
   <div class="hero-text">
     <p class="hero-kicker">We're getting married</p>
     <h1>Xuân Vịnh & Minh Thư</h1>
-    <p class="hero-date">09 . 01 . 2027</p>
+    <p class="hero-date">17 . 01 . 2027</p>
     <button class="scroll-cue" data-scroll-to="#welcome">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="8" y="3" width="8" height="14" rx="4"></rect><path d="M12 7v3"></path></svg>
       Scroll to begin
     </button>
   </div>
-  <p class="hero-strip"><b>Save our date</b> &nbsp;·&nbsp; 09 . 01 . 2027 &nbsp;·&nbsp; TP.HCM, Việt Nam</p>
+  <p class="hero-strip"><b>Save our date</b> &nbsp;·&nbsp; 17 . 01 . 2027 &nbsp;·&nbsp; TP.HCM, Việt Nam</p>
 </header>
 
 <section class="welcome" id="welcome" data-reveal>
@@ -418,7 +418,7 @@
     <div class="wedding-card">
       <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 3v3M9 6h6M12 6l7 5v10H5V11l7-5Z"></path><path d="M10 20v-5h4v5"></path></svg>
       <p class="card-label">Groom's ceremony</p>
-      <p class="card-time">Chủ Nhật 17.01.2027</p>
+      <p class="card-time">Thứ Bảy 09.01.2027</p>
       <p class="card-venue">13:00 tại 183/7/8 Bình Giã, Phường Tam Thắng, TP.HCM</p>
       <div class="card-maps">
         <a class="btn-line" id="mapGroomGoogle" href="#" target="_blank" rel="noopener">Google Maps</a>
@@ -427,7 +427,7 @@
     <div class="wedding-card">
       <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M12 3v3M9 6h6M12 6l7 5v10H5V11l7-5Z"></path><path d="M10 20v-5h4v5"></path></svg>
       <p class="card-label">Bride's ceremony</p>
-      <p class="card-time">Chủ Nhật 17.01.2027</p>
+      <p class="card-time">Thứ Bảy 09.01.2027</p>
       <p class="card-venue">7:30 tại 34/18 Hoàng Ngọc Phách, Phường Phú Thọ Hoà, TP.HCM</p>
       <div class="card-maps">
         <a class="btn-line" id="mapBrideGoogle" href="#" target="_blank" rel="noopener">Google Maps</a>
@@ -436,7 +436,7 @@
     <div class="wedding-card">
       <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="5" y="4" width="14" height="17"></rect><path d="M9 8h2M13 8h2M9 12h2M13 12h2M9 16h2M13 16h2"></path></svg>
       <p class="card-label">Reception</p>
-      <p class="card-time">18:00, Thứ Bảy 09.01.2027</p>
+      <p class="card-time">18:00, Chủ Nhật 17.01.2027</p>
       <p class="card-venue">Capella Gallery Hall, Số 24 đường 3/2, Phường Hoà Hưng, TP.HCM</p>
       <div class="card-maps">
         <a class="btn-line" id="mapReceptionGoogle" href="#" target="_blank" rel="noopener">Google Maps</a>
@@ -537,7 +537,7 @@
        dung cau quote nua) — xem references/footer-quotes.md. -->
   <h3>Xuân Vịnh & Minh Thư</h3>
   <p>With heartfelt thanks for the love and companionship you have always given us. Your presence on our wedding day would be the greatest joy for our families.</p>
-  <p style="font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--charcoal-soft);margin-top:18px">09 . 01 . 2027</p>
+  <p style="font-family:var(--serif);font-style:italic;font-size:1.1rem;color:var(--charcoal-soft);margin-top:18px">17 . 01 . 2027</p>
   <p class="credit">Wedding Invitation by Nupakachi Wedding &amp; Dolinhanh Bridal</p>
   <p class="gift">A design gift for our couples</p>
   <p class="ig"><a href="https://www.instagram.com/nupakachiweddingfilm/" target="_blank" rel="noopener">@nupakachiweddingfilm</a>
@@ -585,7 +585,7 @@
       revealEls.forEach(function (el) { el.classList.add('in'); });
     }
 
-    var target = new Date('2027-01-09T18:00:00+07:00').getTime();
+    var target = new Date('2027-01-17T18:00:00+07:00').getTime();
     function tick() {
       var now = Date.now();
       var diff = Math.max(0, target - now);
@@ -651,7 +651,7 @@
     function buildIcs() {
       return [
         'BEGIN:VCALENDAR', 'VERSION:2.0', 'BEGIN:VEVENT',
-        'DTSTART:20270109T110000Z', 'DTEND:20270109T140000Z',
+        'DTSTART:20270117T110000Z', 'DTEND:20270117T140000Z',
         'SUMMARY:Tiệc cưới Xuân Vịnh & Minh Thư',
         'LOCATION:' + venues.reception,
         'DESCRIPTION:Trân trọng kính mời đến chung vui tiệc cưới của Xuân Vịnh & Minh Thư.',
@@ -670,7 +670,7 @@
     document.getElementById('addGoogleCal').addEventListener('click', function () {
       var url = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
         + '&text=' + encodeURIComponent('Tiệc cưới Xuân Vịnh & Minh Thư')
-        + '&dates=20270109T110000Z/20270109T140000Z'
+        + '&dates=20270117T110000Z/20270117T140000Z'
         + '&details=' + encodeURIComponent('Trân trọng kính mời đến chung vui tiệc cưới của Xuân Vịnh & Minh Thư.')
         + '&location=' + encodeURIComponent(venues.reception);
       window.open(url, '_blank', 'noopener');
